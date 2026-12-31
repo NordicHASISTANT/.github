@@ -4,7 +4,7 @@ We build small Home Assistant projects for everyday routines and share them for 
 
 ## [Polestar 3D Card](https://github.com/NordicHASISTANT/polestar-3d-card)
 
-**[Download v1.0.0](https://github.com/NordicHASISTANT/polestar-3d-card/archive/refs/tags/v1.0.0.zip)** · [English guide](https://github.com/NordicHASISTANT/polestar-3d-card/blob/v1.0.0/README.md) · [Guide français](https://github.com/NordicHASISTANT/polestar-3d-card/blob/v1.0.0/FR.md)
+**[Download v1.0.1](https://github.com/NordicHASISTANT/polestar-3d-card/archive/refs/tags/v1.0.1.zip)** · [English guide](https://github.com/NordicHASISTANT/polestar-3d-card/blob/v1.0.1/README.md) · [Guide français](https://github.com/NordicHASISTANT/polestar-3d-card/blob/v1.0.1/FR.md)
 
 Is the car plugged in? Are the doors locked? How much range is left? This dashboard puts those answers on one screen. Rotate the car and tap the windshield to request preconditioning, or tap the door to lock or unlock it.
 
@@ -13,6 +13,14 @@ Is the car plugged in? Are the doors locked? How much range is left? This dashbo
 The demo runs without a vehicle account. For live data, connect the Unofficial Polestar integration and configure your own entities. Vehicle commands are off by default.
 
 The community edition includes a simple 3D car. The licensed vehicle model shown in the original video is excluded.
+
+## Built with AI. Shared for everyone.
+
+Copy a guided prompt to customize your dashboard, from the free demo to your own 3D model.
+
+[English prompt](https://github.com/NordicHASISTANT/polestar-3d-card/blob/v1.0.1/AI-ASSISTANT-PROMPT.md) · [Prompt français](https://github.com/NordicHASISTANT/polestar-3d-card/blob/v1.0.1/PROMPT-IA-FR.md) · [FAQ](https://github.com/NordicHASISTANT/polestar-3d-card/blob/v1.0.1/FAQ.md) · [3D guide](https://github.com/NordicHASISTANT/polestar-3d-card/blob/v1.0.1/MODEL-PREPARATION.md)
+
+[Commercial model from the original video](https://3dexport.com/3d-model-polestar-2-2024-686243) — optional, sold separately and requires conversion.
 
 ## Use it your way
 
